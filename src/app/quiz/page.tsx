@@ -73,6 +73,126 @@ const questions: Question[] = [
     ],
     correctAnswer: 2,
     explanation: "On donnait couramment du vin et de la bière aux enfants, considérés comme fortifiants et protecteurs contre les maladies."
+  },
+  {
+    id: 6,
+    question: "Quelle position d'accouchement était la plus courante avant la médicalisation ?",
+    options: [
+      "Allongée sur le dos",
+      "Assise ou accroupie",
+      "Sur le côté",
+      "Debout contre un mur"
+    ],
+    correctAnswer: 1,
+    explanation: "Les femmes accouchaient traditionnellement assises ou accroupies, positions plus naturelles et facilitant l'expulsion."
+  },
+  {
+    id: 7,
+    question: "Qui étaient les premiers 'accoucheurs' masculins ?",
+    options: [
+      "Des médecins spécialisés",
+      "Des chirurgiens-barbiers",
+      "Des prêtres",
+      "Des apothicaires"
+    ],
+    correctAnswer: 1,
+    explanation: "Les chirurgiens-barbiers furent les premiers hommes à pratiquer l'obstétrique, avant la spécialisation médicale."
+  },
+  {
+    id: 8,
+    question: "À quel âge commençait-on généralement le sevrage au XIXe siècle ?",
+    options: [
+      "3-6 mois",
+      "6-12 mois",
+      "12-18 mois",
+      "18-24 mois"
+    ],
+    correctAnswer: 2,
+    explanation: "Le sevrage commençait généralement entre 12 et 18 mois, mais variait selon les classes sociales et les régions."
+  },
+  {
+    id: 9,
+    question: "Quel instrument obstétrical a révolutionné les accouchements difficiles ?",
+    options: [
+      "Le stéthoscope",
+      "Les forceps",
+      "Le spéculum",
+      "La ventouse"
+    ],
+    correctAnswer: 1,
+    explanation: "Les forceps, inventés au XVIIe siècle, ont permis d'extraire les enfants lors d'accouchements difficiles, sauvant de nombreuses vies."
+  },
+  {
+    id: 10,
+    question: "Quelle était la principale cause de mortalité infantile ?",
+    options: [
+      "Les malformations congénitales",
+      "Les infections et maladies digestives",
+      "Les accidents domestiques",
+      "La malnutrition uniquement"
+    ],
+    correctAnswer: 1,
+    explanation: "Les infections et maladies digestives étaient la principale cause de mortalité infantile, dues aux conditions d'hygiène précaires."
+  },
+  {
+    id: 11,
+    question: "Comment évoluait le rôle du père lors de l'accouchement ?",
+    options: [
+      "Il était toujours présent",
+      "Il était systématiquement exclu",
+      "Il attendait dans une pièce voisine",
+      "Il participait activement aux soins"
+    ],
+    correctAnswer: 2,
+    explanation: "Le père attendait généralement dans une pièce voisine, exclu de l'événement considéré comme exclusivement féminin."
+  },
+  {
+    id: 12,
+    question: "Quelle était la fonction principale de l'emmaillotement selon les croyances de l'époque ?",
+    options: [
+      "Tenir l'enfant au chaud",
+      "Redresser et former le corps",
+      "Faciliter le transport",
+      "Éviter les blessures"
+    ],
+    correctAnswer: 1,
+    explanation: "L'emmaillotement était censé 'redresser' et former le corps de l'enfant, selon les croyances sur le développement corporel."
+  },
+  {
+    id: 13,
+    question: "À partir de quand les sages-femmes ont-elles commencé à recevoir une formation officielle ?",
+    options: [
+      "XVIe siècle",
+      "XVIIe siècle",
+      "XVIIIe siècle",
+      "XIXe siècle"
+    ],
+    correctAnswer: 2,
+    explanation: "La formation officielle des sages-femmes s'est développée au XVIIIe siècle avec la création d'écoles spécialisées."
+  },
+  {
+    id: 14,
+    question: "Quelle différence majeure existait entre accouchements ruraux et urbains ?",
+    options: [
+      "Aucune différence notable",
+      "Les urbains étaient plus médicalisés",
+      "Les ruraux étaient plus sûrs",
+      "Les urbains duraient plus longtemps"
+    ],
+    correctAnswer: 1,
+    explanation: "Les accouchements urbains, surtout chez les bourgeois, étaient plus médicalisés avec l'intervention de médecins formés."
+  },
+  {
+    id: 15,
+    question: "Quel était le rôle de l'entourage féminin pendant l'accouchement ?",
+    options: [
+      "Simple observation",
+      "Assistance technique et soutien moral",
+      "Préparation des repas uniquement",
+      "Garde des autres enfants"
+    ],
+    correctAnswer: 1,
+    explanation: "L'entourage féminin fournissait une assistance technique (aide physique, préparation du matériel) et un soutien moral essentiel."
   }
 ];
 

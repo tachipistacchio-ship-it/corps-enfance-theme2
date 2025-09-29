@@ -80,6 +80,50 @@ const casPratiques: CasePractique[] = [
       "L'inadaptation aux besoins de l'enfant est généralisée",
       "Les traditions régionales créent une diversité de pratiques"
     ]
+  },
+  {
+    id: 4,
+    title: "Cas n°4 : Accouchement difficile et intervention chirurgicale (1890)",
+    scenario: "Madame Rousseau, 30 ans, épouse d'un industriel lyonnais, connaît des complications lors de son accouchement. Après 18 heures de travail, le docteur Moreau décide d'utiliser les forceps. L'intervention se déroule dans une clinique privée nouvellement équipée. Une infirmière formée assiste le médecin, et des mesures d'hygiène strictes sont appliquées.",
+    questions: [
+      "Quelles sont les innovations médicales présentes dans ce cas ?",
+      "Analysez l'évolution du lieu d'accouchement",
+      "Quels sont les avantages et risques de l'utilisation des forceps ?",
+      "Comment cette situation illustre-t-elle les inégalités sociales ?"
+    ],
+    corrections: [
+      "Innovations : utilisation des forceps, clinique spécialisée, personnel médical formé, mesures d'hygiène, suivi médical prolongé, anesthésie possible (chloroforme).",
+      "Évolution du lieu : passage du domicile à la clinique, environnement médicalisé, équipements spécialisés, isolement de la famille, professionnalisation de l'accouchement.",
+      "Forceps - Avantages : extraction possible lors de complications, réduction de la mortalité maternelle et infantile, intervention rapide. Risques : traumatismes crâniens, lésions maternelles, infections, utilisation parfois prématurée.",
+      "Inégalités sociales : accès aux innovations réservé aux classes aisées, coût élevé des soins privés, formation médicale inégalement répartie, reproduction des privilèges sociaux dans la santé."
+    ],
+    tips: [
+      "Les forceps marquent une révolution dans l'obstétrique",
+      "La médicalisation crée de nouveaux risques tout en réduisant d'autres",
+      "L'accès aux soins modernes dépend fortement du statut social"
+    ]
+  },
+  {
+    id: 5,
+    title: "Cas n°5 : Mortalité infantile dans un faubourg ouvrier (1870)",
+    scenario: "Dans le faubourg Saint-Antoine à Paris, la famille Durand vit dans un logement insalubre. Leur nouveau-né, Paul, présente des signes de faiblesse dès la naissance. La mère, épuisée par le travail en usine, ne peut l'allaiter suffisamment. L'enfant reçoit du lait de vache non pasteurisé et de la bouillie préparée avec de l'eau douteuse. À 3 mois, il développe une diarrhée sévère.",
+    questions: [
+      "Identifiez les facteurs de risque présents dans cette situation",
+      "Analysez l'impact des conditions socio-économiques sur la santé infantile",
+      "Quelles sont les causes probables de la maladie de l'enfant ?",
+      "Comment cette situation évolue-t-elle selon les classes sociales ?"
+    ],
+    corrections: [
+      "Facteurs de risque : logement insalubre, malnutrition maternelle, travail maternel épuisant, alimentation artificielle non sécurisée, eau contaminée, absence de suivi médical, promiscuité.",
+      "Impact socio-économique : pauvreté = malnutrition, conditions de vie précaires, absence d'accès aux soins, travail maternel obligatoire, ignorance des règles d'hygiène, mortalité infantile élevée (30-40% en milieu ouvrier).",
+      "Causes probables : gastro-entérite infectieuse due au lait contaminé, déshydratation, malnutrition, infections opportunistes, absence de soins appropriés, évolution vers la mort probable.",
+      "Variations sociales : bourgeoisie (nourrices sélectionnées, suivi médical, hygiène), classes moyennes (compromis entre tradition et modernité), ouvriers (survie difficile, mortalité élevée), paysans (traditions locales, entraide communautaire)."
+    ],
+    tips: [
+      "La mortalité infantile est un révélateur des inégalités sociales",
+      "L'alimentation artificielle est particulièrement dangereuse à cette époque",
+      "Les conditions de vie déterminent largement les chances de survie"
+    ]
   }
 ];
 
